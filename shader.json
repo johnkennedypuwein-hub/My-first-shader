@@ -3,7 +3,7 @@
   "info": {
     "id": "",
     "name": "My first shader",
-    "description": "",
+    "description": "This shader shows shock waves.",
     "tags": []
   },
   "renderpass": [
